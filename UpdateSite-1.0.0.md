@@ -1,1 +1,1 @@
-Welcome to the EclipseSetupExtensions wiki!
+see <https://github.com/GEBIT/EclipseSetupExtensions/wiki/updates/>
