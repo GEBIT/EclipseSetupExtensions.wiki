@@ -1,3 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <site>
+   <feature url="features/SetupExtensionsBootstrap_1.1.0.201707031438.jar" id="SetupExtensionsBootstrap" version="1.1.0.201707031438"/>
+   <feature url="features/SetupExtensions_1.1.0.201707031438.jar" id="SetupExtensions" version="1.1.0.201707031438"/>
 </site>
