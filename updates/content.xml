@@ -1,16 +1,55 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?metadataRepository version='1.1.0'?>
+<?metadataRepository version='1.2.0'?>
 <repository name='Exported Repository' type='org.eclipse.equinox.internal.p2.metadata.repository.LocalMetadataRepository' version='1.0.0'>
   <properties size='2'>
-    <property name='p2.timestamp' value='1499085512198'/>
+    <property name='p2.timestamp' value='1538385717765'/>
     <property name='p2.compressed' value='true'/>
   </properties>
   <references size='2'>
     <repository uri='https://github.com/GEBIT/EclipseSetupExtensions/wiki/updates/' url='https://github.com/GEBIT/EclipseSetupExtensions/wiki/updates/' type='0' options='0'/>
     <repository uri='https://github.com/GEBIT/EclipseSetupExtensions/wiki/updates/' url='https://github.com/GEBIT/EclipseSetupExtensions/wiki/updates/' type='1' options='0'/>
   </references>
-  <units size='12'>
-    <unit id='SetupExtensions.feature.jar' version='1.1.0.201707031438'>
+  <units size='8'>
+    <unit id='SetupExtensionsBootstrap.feature.jar' version='1.1.1.201809281547'>
+      <properties size='8'>
+        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
+        <property name='org.eclipse.equinox.p2.description' value='%description'/>
+        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
+        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
+        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
+        <property name='df_LT.featureName' value='Eclipse Installer Extensions Bootstrap Setup Tasks'/>
+        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
+        <property name='df_LT.providerName' value='Gebit.de'/>
+      </properties>
+      <provides size='3'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.jar' version='1.1.1.201809281547'/>
+        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
+        <provided namespace='org.eclipse.update.feature' name='SetupExtensionsBootstrap' version='1.1.1.201809281547'/>
+      </provides>
+      <filter>
+        (org.eclipse.update.install.features=true)
+      </filter>
+      <artifacts size='1'>
+        <artifact classifier='org.eclipse.update.feature' id='SetupExtensionsBootstrap' version='1.1.1.201809281547'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+      <touchpointData size='1'>
+        <instructions size='1'>
+          <instruction key='zipped'>
+            true
+          </instruction>
+        </instructions>
+      </touchpointData>
+      <licenses size='1'>
+        <license uri='http://www.example.org/SetupExtensionsBootstrap/license.html' url='http://www.example.org/SetupExtensionsBootstrap/license.html'>
+          %license
+        </license>
+      </licenses>
+      <copyright uri='http://www.example.org/SetupExtensionsBootstrapcopyright.html' url='http://www.example.org/SetupExtensionsBootstrapcopyright.html'>
+        %copyright
+      </copyright>
+    </unit>
+    <unit id='SetupExtensions.feature.jar' version='1.1.0.201809281547'>
       <properties size='8'>
         <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
         <property name='org.eclipse.equinox.p2.description' value='%description'/>
@@ -22,15 +61,15 @@
         <property name='df_LT.providerName' value='Gebit.de'/>
       </properties>
       <provides size='3'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' version='1.1.0.201707031438'/>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' version='1.1.0.201809281547'/>
         <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
-        <provided namespace='org.eclipse.update.feature' name='SetupExtensions' version='1.1.0.201707031438'/>
+        <provided namespace='org.eclipse.update.feature' name='SetupExtensions' version='1.1.0.201809281547'/>
       </provides>
       <filter>
         (org.eclipse.update.install.features=true)
       </filter>
       <artifacts size='1'>
-        <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.1.0.201707031438'/>
+        <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.1.0.201809281547'/>
       </artifacts>
       <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
       <touchpointData size='1'>
@@ -49,8 +88,8 @@
         %copyright
       </copyright>
     </unit>
-    <unit id='SetupExtensions' version='1.0.0.201602111703'>
-      <update id='SetupExtensions' range='[0.0.0,1.0.0.201602111703)' severity='0'/>
+    <unit id='SetupExtensions' version='1.1.0.201809281547'>
+      <update id='SetupExtensions' range='[0.0.0,1.1.0.201809281547)' severity='0'/>
       <properties size='5'>
         <property name='df_LT.pluginName' value='Setup Extensions Setup Task'/>
         <property name='df_LT.providerName' value='Gebit.de'/>
@@ -58,17 +97,22 @@
         <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
         <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
       </properties>
-      <provides size='7'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' version='1.0.0.201602111703'/>
-        <provided namespace='osgi.bundle' name='SetupExtensions' version='1.0.0.201602111703'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions' version='1.0.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.impl' version='1.0.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.util' version='1.0.0'/>
+      <provides size='8'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' version='1.1.0.201809281547'/>
+        <provided namespace='osgi.bundle' name='SetupExtensions' version='1.1.0.201809281547'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions' version='1.1.0'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.impl' version='1.1.0'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.util' version='1.1.0'/>
+        <provided namespace='osgi.identity' name='SetupExtensions' version='1.1.0.201809281547'>
+          <properties size='1'>
+            <property name='type' value='osgi.bundle'/>
+          </properties>
+        </provided>
         <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
         <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
       </provides>
       <requires size='10'>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='[3.5.0,4.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
         <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
         <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.3.0,2.0.0)'/>
         <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.3.0,2.0.0)'/>
@@ -80,19 +124,63 @@
         <required namespace='osgi.bundle' name='org.eclipse.swt' range='0.0.0'/>
       </requires>
       <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.0.0.201602111703'/>
+        <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.1.0.201809281547'/>
       </artifacts>
       <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
       <touchpointData size='1'>
         <instructions size='1'>
           <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensions;singleton:=true&#xA;Bundle-Version: 1.0.0.201602111703
+            Bundle-SymbolicName: SetupExtensions;singleton:=true&#xA;Bundle-Version: 1.1.0.201809281547
           </instruction>
         </instructions>
       </touchpointData>
     </unit>
-    <unit id='SetupExtensionsBootstrap.edit' version='1.1.0.201707031438'>
-      <update id='SetupExtensionsBootstrap.edit' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
+    <unit id='SetupExtensionsBootstrap' version='1.1.1.201809281547'>
+      <update id='SetupExtensionsBootstrap' range='[0.0.0,1.1.1.201809281547)' severity='0'/>
+      <properties size='5'>
+        <property name='df_LT.pluginName' value='Setup Extensions Setup Task'/>
+        <property name='df_LT.providerName' value='Gebit.de'/>
+        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
+        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
+        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
+      </properties>
+      <provides size='8'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap' version='1.1.1.201809281547'/>
+        <provided namespace='osgi.bundle' name='SetupExtensionsBootstrap' version='1.1.1.201809281547'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap' version='1.1.1'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.impl' version='1.1.1'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.util' version='1.1.1'/>
+        <provided namespace='osgi.identity' name='SetupExtensionsBootstrap' version='1.1.1.201809281547'>
+          <properties size='1'>
+            <property name='type' value='osgi.bundle'/>
+          </properties>
+        </provided>
+        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
+        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
+      </provides>
+      <requires size='7'>
+        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.3.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup.core' range='[1.3.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.3.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.swt' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup.core' range='0.0.0'/>
+      </requires>
+      <artifacts size='1'>
+        <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap' version='1.1.1.201809281547'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+      <touchpointData size='1'>
+        <instructions size='1'>
+          <instruction key='manifest'>
+            Bundle-SymbolicName: SetupExtensionsBootstrap;singleton:=true&#xA;Bundle-Version: 1.1.1.201809281547
+          </instruction>
+        </instructions>
+      </touchpointData>
+    </unit>
+    <unit id='SetupExtensions.edit' version='1.1.0.201809281547'>
+      <update id='SetupExtensions.edit' range='[0.0.0,1.1.0.201809281547)' severity='0'/>
       <properties size='5'>
         <property name='df_LT.pluginName' value='Setup Extensions Setup Task Edit Support'/>
         <property name='df_LT.providerName' value='Example.org'/>
@@ -100,10 +188,130 @@
         <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
         <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
       </properties>
-      <provides size='5'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.edit' version='1.1.0.201707031438'/>
-        <provided namespace='osgi.bundle' name='SetupExtensionsBootstrap.edit' version='1.1.0.201707031438'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.provider' version='1.1.0'/>
+      <provides size='6'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' version='1.1.0.201809281547'/>
+        <provided namespace='osgi.bundle' name='SetupExtensions.edit' version='1.1.0.201809281547'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.provider' version='1.1.0'/>
+        <provided namespace='osgi.identity' name='SetupExtensions.edit' version='1.1.0.201809281547'>
+          <properties size='1'>
+            <property name='type' value='osgi.bundle'/>
+          </properties>
+        </provided>
+        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
+        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
+      </provides>
+      <requires size='8'>
+        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.emf.edit' range='[2.10.0,3.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.1.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup.edit' range='[1.1.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.1.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='org.eclipse.oomph.base.edit' range='[1.1.0,2.0.0)'/>
+        <required namespace='osgi.bundle' name='SetupExtensions' range='[1.0.0,2.0.0)'/>
+      </requires>
+      <artifacts size='1'>
+        <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.1.0.201809281547'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+      <touchpointData size='1'>
+        <instructions size='1'>
+          <instruction key='manifest'>
+            Bundle-SymbolicName: SetupExtensions.edit;singleton:=true&#xA;Bundle-Version: 1.1.0.201809281547
+          </instruction>
+        </instructions>
+      </touchpointData>
+    </unit>
+    <unit id='SetupExtensionsBootstrap.feature.group' version='1.1.1.201809281547' singleton='false'>
+      <update id='SetupExtensionsBootstrap.feature.group' range='[0.0.0,1.1.1.201809281547)' severity='0'/>
+      <properties size='9'>
+        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
+        <property name='org.eclipse.equinox.p2.description' value='%description'/>
+        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
+        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
+        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
+        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
+        <property name='df_LT.featureName' value='Eclipse Installer Extensions Bootstrap Setup Tasks'/>
+        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
+        <property name='df_LT.providerName' value='Gebit.de'/>
+      </properties>
+      <provides size='2'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.group' version='1.1.1.201809281547'/>
+        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
+      </provides>
+      <requires size='3'>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap' range='[1.1.1.201809281547,1.1.1.201809281547]'/>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.edit' range='[1.1.1.201809281547,1.1.1.201809281547]'/>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.jar' range='[1.1.1.201809281547,1.1.1.201809281547]'>
+          <filter>
+            (org.eclipse.update.install.features=true)
+          </filter>
+        </required>
+      </requires>
+      <touchpoint id='null' version='0.0.0'/>
+      <licenses size='1'>
+        <license uri='http://www.example.org/SetupExtensionsBootstrap/license.html' url='http://www.example.org/SetupExtensionsBootstrap/license.html'>
+          %license
+        </license>
+      </licenses>
+      <copyright uri='http://www.example.org/SetupExtensionsBootstrapcopyright.html' url='http://www.example.org/SetupExtensionsBootstrapcopyright.html'>
+        %copyright
+      </copyright>
+    </unit>
+    <unit id='SetupExtensions.feature.group' version='1.1.0.201809281547' singleton='false'>
+      <update id='SetupExtensions.feature.group' range='[0.0.0,1.1.0.201809281547)' severity='0'/>
+      <properties size='9'>
+        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
+        <property name='org.eclipse.equinox.p2.description' value='%description'/>
+        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
+        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
+        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
+        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
+        <property name='df_LT.featureName' value='Eclipse Installer Extensions Setup Tasks'/>
+        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
+        <property name='df_LT.providerName' value='Gebit.de'/>
+      </properties>
+      <provides size='2'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.group' version='1.1.0.201809281547'/>
+        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
+      </provides>
+      <requires size='3'>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' range='[1.1.0.201809281547,1.1.0.201809281547]'/>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' range='[1.1.0.201809281547,1.1.0.201809281547]'/>
+        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' range='[1.1.0.201809281547,1.1.0.201809281547]'>
+          <filter>
+            (org.eclipse.update.install.features=true)
+          </filter>
+        </required>
+      </requires>
+      <touchpoint id='null' version='0.0.0'/>
+      <licenses size='1'>
+        <license uri='http://www.example.org/SetupExtensions/license.html' url='http://www.example.org/SetupExtensions/license.html'>
+          %license
+        </license>
+      </licenses>
+      <copyright uri='http://www.example.org/SetupExtensions/copyright.html' url='http://www.example.org/SetupExtensions/copyright.html'>
+        %copyright
+      </copyright>
+    </unit>
+    <unit id='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'>
+      <update id='SetupExtensionsBootstrap.edit' range='[0.0.0,1.1.1.201809281547)' severity='0'/>
+      <properties size='5'>
+        <property name='df_LT.pluginName' value='Setup Extensions Setup Task Edit Support'/>
+        <property name='df_LT.providerName' value='Example.org'/>
+        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
+        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
+        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
+      </properties>
+      <provides size='6'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'/>
+        <provided namespace='osgi.bundle' name='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'/>
+        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.provider' version='1.1.1'/>
+        <provided namespace='osgi.identity' name='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'>
+          <properties size='1'>
+            <property name='type' value='osgi.bundle'/>
+          </properties>
+        </provided>
         <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
         <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
       </provides>
@@ -118,357 +326,16 @@
         <required namespace='osgi.bundle' name='SetupExtensionsBootstrap' range='[1.0.0,2.0.0)'/>
       </requires>
       <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap.edit' version='1.1.0.201707031438'/>
+        <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'/>
       </artifacts>
       <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
       <touchpointData size='1'>
         <instructions size='1'>
           <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensionsBootstrap.edit;singleton:=true&#xA;Bundle-Version: 1.1.0.201707031438
+            Bundle-SymbolicName: SetupExtensionsBootstrap.edit;singleton:=true&#xA;Bundle-Version: 1.1.1.201809281547
           </instruction>
         </instructions>
       </touchpointData>
-    </unit>
-    <unit id='SetupExtensions.feature.group' version='1.1.0.201707031438' singleton='false'>
-      <update id='SetupExtensions.feature.group' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
-      <properties size='9'>
-        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
-        <property name='org.eclipse.equinox.p2.description' value='%description'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
-        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
-        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
-        <property name='df_LT.featureName' value='Eclipse Installer Extensions Setup Tasks'/>
-        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-      </properties>
-      <provides size='2'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.group' version='1.1.0.201707031438'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='3'>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' range='[1.1.0.201707031438,1.1.0.201707031438]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' range='[1.1.0.201707031438,1.1.0.201707031438]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' range='[1.1.0.201707031438,1.1.0.201707031438]'>
-          <filter>
-            (org.eclipse.update.install.features=true)
-          </filter>
-        </required>
-      </requires>
-      <touchpoint id='null' version='0.0.0'/>
-      <licenses size='1'>
-        <license uri='http://www.example.org/SetupExtensions/license.html' url='http://www.example.org/SetupExtensions/license.html'>
-          %license
-        </license>
-      </licenses>
-      <copyright uri='http://www.example.org/SetupExtensions/copyright.html' url='http://www.example.org/SetupExtensions/copyright.html'>
-        %copyright
-      </copyright>
-    </unit>
-    <unit id='SetupExtensions.edit' version='1.0.0.201602111703'>
-      <update id='SetupExtensions.edit' range='[0.0.0,1.0.0.201602111703)' severity='0'/>
-      <properties size='5'>
-        <property name='df_LT.pluginName' value='Setup Extensions Setup Task Edit Support'/>
-        <property name='df_LT.providerName' value='Example.org'/>
-        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
-      </properties>
-      <provides size='5'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' version='1.0.0.201602111703'/>
-        <provided namespace='osgi.bundle' name='SetupExtensions.edit' version='1.0.0.201602111703'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.provider' version='1.0.0'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='8'>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='[3.5.0,4.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.edit' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup.edit' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base.edit' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='SetupExtensions' range='[1.0.0,2.0.0)'/>
-      </requires>
-      <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.0.0.201602111703'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensions.edit;singleton:=true&#xA;Bundle-Version: 1.0.0.201602111703
-          </instruction>
-        </instructions>
-      </touchpointData>
-    </unit>
-    <unit id='SetupExtensions.feature.group' version='1.0.0.201602111703' singleton='false'>
-      <update id='SetupExtensions.feature.group' range='[0.0.0,1.0.0.201602111703)' severity='0'/>
-      <properties size='9'>
-        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
-        <property name='org.eclipse.equinox.p2.description' value='%description'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
-        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
-        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
-        <property name='df_LT.featureName' value='Eclipse Installer Extensions Setup Tasks'/>
-        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-      </properties>
-      <provides size='2'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.group' version='1.0.0.201602111703'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='3'>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' range='[1.0.0.201602111703,1.0.0.201602111703]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' range='[1.0.0.201602111703,1.0.0.201602111703]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' range='[1.0.0.201602111703,1.0.0.201602111703]'>
-          <filter>
-            (org.eclipse.update.install.features=true)
-          </filter>
-        </required>
-      </requires>
-      <touchpoint id='null' version='0.0.0'/>
-      <licenses size='1'>
-        <license uri='http://www.example.org/SetupExtensions/license.html' url='http://www.example.org/SetupExtensions/license.html'>
-          %license
-        </license>
-      </licenses>
-      <copyright uri='http://www.example.org/SetupExtensions/copyright.html' url='http://www.example.org/SetupExtensions/copyright.html'>
-        %copyright
-      </copyright>
-    </unit>
-    <unit id='SetupExtensions.edit' version='1.1.0.201707031438'>
-      <update id='SetupExtensions.edit' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
-      <properties size='5'>
-        <property name='df_LT.pluginName' value='Setup Extensions Setup Task Edit Support'/>
-        <property name='df_LT.providerName' value='Example.org'/>
-        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
-      </properties>
-      <provides size='5'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.edit' version='1.1.0.201707031438'/>
-        <provided namespace='osgi.bundle' name='SetupExtensions.edit' version='1.1.0.201707031438'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.provider' version='1.1.0'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='8'>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.edit' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup.edit' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base.edit' range='[1.1.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='SetupExtensions' range='[1.0.0,2.0.0)'/>
-      </requires>
-      <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.1.0.201707031438'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensions.edit;singleton:=true&#xA;Bundle-Version: 1.1.0.201707031438
-          </instruction>
-        </instructions>
-      </touchpointData>
-    </unit>
-    <unit id='SetupExtensionsBootstrap' version='1.1.0.201707031438'>
-      <update id='SetupExtensionsBootstrap' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
-      <properties size='5'>
-        <property name='df_LT.pluginName' value='Setup Extensions Setup Task'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
-      </properties>
-      <provides size='7'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap' version='1.1.0.201707031438'/>
-        <provided namespace='osgi.bundle' name='SetupExtensionsBootstrap' version='1.1.0.201707031438'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap' version='1.1.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.impl' version='1.1.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensionsbootstrap.util' version='1.1.0'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='5'>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.3.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.3.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.swt' range='0.0.0'/>
-      </requires>
-      <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap' version='1.1.0.201707031438'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensionsBootstrap;singleton:=true&#xA;Bundle-Version: 1.1.0.201707031438
-          </instruction>
-        </instructions>
-      </touchpointData>
-    </unit>
-    <unit id='SetupExtensions.feature.jar' version='1.0.0.201602111703'>
-      <properties size='8'>
-        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
-        <property name='org.eclipse.equinox.p2.description' value='%description'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
-        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
-        <property name='df_LT.featureName' value='Eclipse Installer Extensions Setup Tasks'/>
-        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-      </properties>
-      <provides size='3'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions.feature.jar' version='1.0.0.201602111703'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
-        <provided namespace='org.eclipse.update.feature' name='SetupExtensions' version='1.0.0.201602111703'/>
-      </provides>
-      <filter>
-        (org.eclipse.update.install.features=true)
-      </filter>
-      <artifacts size='1'>
-        <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.0.0.201602111703'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='zipped'>
-            true
-          </instruction>
-        </instructions>
-      </touchpointData>
-      <licenses size='1'>
-        <license uri='http://www.example.org/SetupExtensions/license.html' url='http://www.example.org/SetupExtensions/license.html'>
-          %license
-        </license>
-      </licenses>
-      <copyright uri='http://www.example.org/SetupExtensions/copyright.html' url='http://www.example.org/SetupExtensions/copyright.html'>
-        %copyright
-      </copyright>
-    </unit>
-    <unit id='SetupExtensionsBootstrap.feature.group' version='1.1.0.201707031438' singleton='false'>
-      <update id='SetupExtensionsBootstrap.feature.group' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
-      <properties size='9'>
-        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
-        <property name='org.eclipse.equinox.p2.description' value='%description'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
-        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
-        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
-        <property name='df_LT.featureName' value='Eclipse Installer Extensions Bootstrap Setup Tasks'/>
-        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-      </properties>
-      <provides size='2'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.group' version='1.1.0.201707031438'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='3'>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap' range='[1.1.0.201707031438,1.1.0.201707031438]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.edit' range='[1.1.0.201707031438,1.1.0.201707031438]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.jar' range='[1.1.0.201707031438,1.1.0.201707031438]'>
-          <filter>
-            (org.eclipse.update.install.features=true)
-          </filter>
-        </required>
-      </requires>
-      <touchpoint id='null' version='0.0.0'/>
-      <licenses size='1'>
-        <license uri='http://www.example.org/SetupExtensionsBootstrap/license.html' url='http://www.example.org/SetupExtensionsBootstrap/license.html'>
-          %license
-        </license>
-      </licenses>
-      <copyright uri='http://www.example.org/SetupExtensionsBootstrapcopyright.html' url='http://www.example.org/SetupExtensionsBootstrapcopyright.html'>
-        %copyright
-      </copyright>
-    </unit>
-    <unit id='SetupExtensions' version='1.1.0.201707031438'>
-      <update id='SetupExtensions' range='[0.0.0,1.1.0.201707031438)' severity='0'/>
-      <properties size='5'>
-        <property name='df_LT.pluginName' value='Setup Extensions Setup Task'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-        <property name='org.eclipse.equinox.p2.name' value='%pluginName'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
-      </properties>
-      <provides size='7'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensions' version='1.1.0.201707031438'/>
-        <provided namespace='osgi.bundle' name='SetupExtensions' version='1.1.0.201707031438'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions' version='1.1.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.impl' version='1.1.0'/>
-        <provided namespace='java.package' name='de.gebit.eclipse.installer.setupextensions.util' version='1.1.0'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
-        <provided namespace='org.eclipse.equinox.p2.localization' name='df_LT' version='1.0.0'/>
-      </provides>
-      <requires size='10'>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.emf.ecore' range='[2.10.0,3.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.setup' range='[1.3.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.oomph.base' range='[1.3.0,2.0.0)'/>
-        <required namespace='osgi.bundle' name='org.eclipse.core.resources' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.apache.ivyde.eclipse' range='2.2.0' optional='true' greedy='false'/>
-        <required namespace='osgi.bundle' name='org.eclipse.core.commands' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.ui.workbench' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.jdt.core' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.swt' range='0.0.0'/>
-      </requires>
-      <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.1.0.201707031438'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='manifest'>
-            Bundle-SymbolicName: SetupExtensions;singleton:=true&#xA;Bundle-Version: 1.1.0.201707031438
-          </instruction>
-        </instructions>
-      </touchpointData>
-    </unit>
-    <unit id='SetupExtensionsBootstrap.feature.jar' version='1.1.0.201707031438'>
-      <properties size='8'>
-        <property name='org.eclipse.equinox.p2.name' value='%featureName'/>
-        <property name='org.eclipse.equinox.p2.description' value='%description'/>
-        <property name='org.eclipse.equinox.p2.provider' value='%providerName'/>
-        <property name='df_LT.license' value='&lt;Enter license&gt;'/>
-        <property name='df_LT.copyright' value='&lt;Enter copyright&gt;'/>
-        <property name='df_LT.featureName' value='Eclipse Installer Extensions Bootstrap Setup Tasks'/>
-        <property name='df_LT.description' value='Contains the setup model extension and edit support plugins for Setup Extensions.'/>
-        <property name='df_LT.providerName' value='Gebit.de'/>
-      </properties>
-      <provides size='3'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='SetupExtensionsBootstrap.feature.jar' version='1.1.0.201707031438'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
-        <provided namespace='org.eclipse.update.feature' name='SetupExtensionsBootstrap' version='1.1.0.201707031438'/>
-      </provides>
-      <filter>
-        (org.eclipse.update.install.features=true)
-      </filter>
-      <artifacts size='1'>
-        <artifact classifier='org.eclipse.update.feature' id='SetupExtensionsBootstrap' version='1.1.0.201707031438'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='zipped'>
-            true
-          </instruction>
-        </instructions>
-      </touchpointData>
-      <licenses size='1'>
-        <license uri='http://www.example.org/SetupExtensionsBootstrap/license.html' url='http://www.example.org/SetupExtensionsBootstrap/license.html'>
-          %license
-        </license>
-      </licenses>
-      <copyright uri='http://www.example.org/SetupExtensionsBootstrapcopyright.html' url='http://www.example.org/SetupExtensionsBootstrapcopyright.html'>
-        %copyright
-      </copyright>
     </unit>
   </units>
 </repository>

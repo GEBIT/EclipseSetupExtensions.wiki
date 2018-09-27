@@ -1,75 +1,46 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?artifactRepository version='1.1.0'?>
 <repository name='Exported Repository' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1.0.0'>
-  <properties size='3'>
-    <property name='p2.timestamp' value='1499085512198'/>
+  <properties size='2'>
+    <property name='p2.timestamp' value='1538385717760'/>
     <property name='p2.compressed' value='true'/>
-    <property name='publishPackFilesAsSiblings' value='true'/>
   </properties>
-  <mappings size='5'>
-    <rule filter='(&amp; (classifier=osgi.bundle) (format=packed))' output='${repoUrl}/plugins/${id}_${version}.jar.pack.gz'/>
+  <mappings size='3'>
     <rule filter='(&amp; (classifier=osgi.bundle))' output='${repoUrl}/plugins/${id}_${version}.jar'/>
     <rule filter='(&amp; (classifier=binary))' output='${repoUrl}/binary/${id}_${version}'/>
-    <rule filter='(&amp; (classifier=org.eclipse.update.feature) (format=packed))' output='${repoUrl}/features/${id}_${version}.jar.pack.gz'/>
     <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
   </mappings>
-  <artifacts size='9'>
-    <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.1.0.201707031438'>
-      <properties size='2'>
-        <property name='artifact.size' value='4096'/>
-        <property name='download.size' value='27160'/>
-      </properties>
-    </artifact>
-    <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.0.0.201602111703'>
-      <properties size='3'>
-        <property name='artifact.size' value='45860'/>
-        <property name='download.size' value='45860'/>
-        <property name='download.md5' value='9179fa7eb8594c156fc49dd2fda13fba'/>
-      </properties>
-    </artifact>
-    <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap.edit' version='1.1.0.201707031438'>
-      <properties size='2'>
-        <property name='artifact.size' value='4096'/>
-        <property name='download.size' value='18076'/>
-      </properties>
-    </artifact>
-    <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.0.0.201602111703'>
-      <properties size='4'>
-        <property name='download.contentType' value='application/zip'/>
-        <property name='download.size' value='5949'/>
-        <property name='artifact.size' value='5949'/>
-        <property name='download.md5' value='c4dd63d74a84e5a55e0c1a72f0f57dde'/>
-      </properties>
-    </artifact>
-    <artifact classifier='org.eclipse.update.feature' id='SetupExtensionsBootstrap' version='1.1.0.201707031438'>
+  <artifacts size='6'>
+    <artifact classifier='org.eclipse.update.feature' id='SetupExtensionsBootstrap' version='1.1.1.201809281547'>
       <properties size='2'>
         <property name='download.contentType' value='application/zip'/>
-        <property name='download.size' value='973'/>
+        <property name='download.size' value='962'/>
       </properties>
     </artifact>
-    <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.1.0.201707031438'>
-      <properties size='2'>
-        <property name='artifact.size' value='4096'/>
-        <property name='download.size' value='35405'/>
+    <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.1.0.201809281547'>
+      <properties size='1'>
+        <property name='download.size' value='27116'/>
       </properties>
     </artifact>
-    <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap' version='1.1.0.201707031438'>
-      <properties size='2'>
-        <property name='artifact.size' value='4096'/>
-        <property name='download.size' value='84211'/>
+    <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap' version='1.1.1.201809281547'>
+      <properties size='1'>
+        <property name='download.size' value='87650'/>
       </properties>
     </artifact>
-    <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.1.0.201707031438'>
+    <artifact classifier='osgi.bundle' id='SetupExtensionsBootstrap.edit' version='1.1.1.201809281547'>
+      <properties size='1'>
+        <property name='download.size' value='20798'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='SetupExtensions' version='1.1.0.201809281547'>
+      <properties size='1'>
+        <property name='download.size' value='35369'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='SetupExtensions' version='1.1.0.201809281547'>
       <properties size='2'>
         <property name='download.contentType' value='application/zip'/>
-        <property name='download.size' value='957'/>
-      </properties>
-    </artifact>
-    <artifact classifier='osgi.bundle' id='SetupExtensions.edit' version='1.0.0.201602111703'>
-      <properties size='3'>
-        <property name='artifact.size' value='36404'/>
-        <property name='download.size' value='36404'/>
-        <property name='download.md5' value='bd1c5fd52ad9fb3d2dd247713285b088'/>
+        <property name='download.size' value='949'/>
       </properties>
     </artifact>
   </artifacts>
